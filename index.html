@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>In Loving Memory of Julia Wambui Waweru</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #2b1f38; }
+  #pdf-frame { width: 100%; height: 100vh; border: none; display: block; }
+  .fallback { display: none; text-align: center; padding: 40px 20px; font-family: Georgia, serif; color: #eee; }
+  .fallback a { color: #fff; background: #6a3fa0; padding: 12px 24px; border-radius: 6px; text-decoration: none; display: inline-block; margin-top: 16px; }
+</style>
+</head>
+<body>
+  <iframe id="pdf-frame" src="eulogy.pdf" title="Eulogy - Julia Wambui Waweru"></iframe>
+  <div class="fallback" id="fallback">
+    <p>In Loving Memory of Julia Wambui Waweru</p>
+    <a href="eulogy.pdf">View Eulogy PDF</a>
+  </div>
+  <script>
+    // Some mobile browsers don't render iframes of PDFs well; offer a direct link fallback.
+    var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+    if (isMobile) {
+      document.getElementById('fallback').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
